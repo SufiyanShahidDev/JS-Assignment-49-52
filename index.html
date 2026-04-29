@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment 43 to 48</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f4f4f4;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .box {
+            width: 350px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        input,
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #0b74de;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .result {
+            margin-top: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            width: 350px;
+        }
+
+        .item-box {
+            width: 500px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        .btn {
+            padding: 8px 15px;
+            border: none;
+            background: #0b74de;
+            color: white;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .tablebox {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            width: 700px;
+            margin-bottom: 20px;
+        }
+
+        .spacing {
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        .tableinput {
+            width: 180px;
+        }
+
+        .tablebutton {
+            background: #0b74de;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th,
+        td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .deleteBtn {
+            background: red;
+        }
+
+        .editBtn {
+            background: green;
+        }
+
+        .hiddenForm {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            width: 700px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="container">
+
+        <h1>JavaScript Assignment 49-57</h1>
+
+        <!-- // Answer1 -->
+
+        <div class="box">
+            <h2>Signup Form</h2>
+
+            <form onsubmit="showData(); return false;">
+                <input type="text" id="name" placeholder="Enter your name">
+                <input type="email" id="email" placeholder="Enter your email">
+                <input type="password" id="password" placeholder="Enter your password">
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <div class="result">
+            <h3>Submitted Data</h3>
+            <p id="displayData">No data submitted yet.</p>
+        </div>
+        <br><br>
+
+
+        <!-- Answer2 -->
+
+        <div class="item-box">
+            <h2>Mobile Phone</h2>
+            <p>
+                This mobile phone comes with a good display, battery, and camera.
+                <span id="dots">...</span>
+                <span id="more" style="display:none;">
+                    It also has a fast processor, large storage, and smooth performance for daily use.
+                    The phone is best for students and normal users.
+                </span>
+            </p>
+
+            <button onclick="readMore()" class="btn">Read More</button>
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <!-- Answer3 -->
+
+
+        <div class="tablebox">
+
+            <h2>Student Form</h2>
+
+            <input class="spacing tableinput" type="text" id="studentname" placeholder="Enter Name">
+
+            <input class="spacing tableinput" type="text" id="studentClass" placeholder="Enter Class">
+
+            <input class="spacing tableinput" type="text" id="age" placeholder="Enter Age">
+
+            <br>
+
+            <button class="spacing tablebutton" onclick="addStudent()">
+                Add Student
+            </button>
+
+        </div>
+
+
+        <div class="tablebox">
+
+            <table id="studentTable">
+
+                <tr>
+                    <th>Name</th>
+                    <th>Class</th>
+                    <th>Age</th>
+                    <th>Edit</th>
+                    <th>Delete</th>
+                </tr>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="hiddenForm" id="editBox">
+
+            <h2>Edit Student</h2>
+
+            <input class="spacing tableinput" id="editName" type="text">
+
+            <input class="spacing tableinput" id="editClass" type="text">
+
+            <input class="spacing tableinput" id="editAge" type="text">
+
+            <br>
+
+            <button class="spacing editBtn" onclick="updateStudent()">
+                Update
+            </button>
+
+        </div>
+
+
+
+
+    </div>
+
+
+
+</body>
+<script src="app.js"></script>
+
+</html>
